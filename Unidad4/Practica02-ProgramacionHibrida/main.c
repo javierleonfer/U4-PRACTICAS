@@ -1,7 +1,6 @@
-// ============================================================
+
 // Unidad 4 - Practica 02: Programacion hibrida (C + MASM)
 // main.c -> llama al procedimiento Sumar escrito en Sumar.asm
-// ============================================================
 #include <stdio.h>
 
 /* Llamado del procedimiento */
