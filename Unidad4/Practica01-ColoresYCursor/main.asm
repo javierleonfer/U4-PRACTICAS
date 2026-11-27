@@ -1,7 +1,7 @@
-; ============================================================
 ; Unidad 4 - Practica 01: Colores y movimiento del cursor
 ; Lenguaje ensamblador (MASM + Irvine32)
-; ============================================================
+;clase de DR.Medina 8-9hrs
+;LEON FERNANDEZ ALEXIS JAVIER 
 INCLUDE Irvine32.inc
 
 .data
@@ -22,7 +22,8 @@ main PROC
     call WriteString
     call ReadChar               ; espera una tecla
 
-    ; Mover el cursor a columna 64, fila 2
+    ; Mover el cursor a columna 64, fila 2 
+    ;recordar x colummna ,,fila eje y 
     mov dl, 64                  ; DL = columna (X)
     mov dh, 2                   ; DH = fila (Y)
     call Gotoxy
